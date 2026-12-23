@@ -1,1 +1,1 @@
-minio/minio:latest
+pgvector:0.8.7-pg17-bookworm
