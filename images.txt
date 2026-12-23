@@ -1,1 +1,1 @@
-pgvector:0.8.7-pg17-bookworm
+pgvector/pgvector:0.8.7-pg17-bookworm
